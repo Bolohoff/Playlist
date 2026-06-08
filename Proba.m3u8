@@ -1,0 +1,87 @@
+#EXTM3U
+#EXTINF:-1,Первый канал
+http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8?version=3#parser
+#EXTINF:-1,Россия 1 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8?version=3#parser
+#EXTINF:-1,ТВ Центр 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8?version=3#parser
+#EXTINF:-1,НТВ 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=3#parser
+#EXTINF:-1,НТВ HD
+https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
+#EXTINF:-1,5 канал 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8?version=3#parser
+#EXTINF:-1,Россия К 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8?version=3#parser
+#EXTINF:-1,Россия 24
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8?version=3#parser
+#EXTINF:-1,Матч!
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8?version=3#parser
+#EXTINF:-1,ОТР 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://ort-tv.ru/android-icon-192x192.png",ОРТ-Планета
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R03_ORTPLANET/variant.m3u8?version=3#parser
+#EXTINF:-1,СТС
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=3#parser
+#EXTINF:-1,СТС Love 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8?version=3#parser
+#EXTINF:-1,РЕН ТВ 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8?version=3#parser
+#EXTINF:-1,Домашний 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://online-red.com/images/tv/tv3.png",ТВ 3 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://sarestelecom.ru/wp-content/uploads/2017/06/ch-pyatnica.png",Пятница! 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://sarestelecom.ru/wp-content/uploads/2017/06/ch-pyatnica.png",Пятница Int
+https://stream01.vnet.am/Pyatnica/mono.m3u8
+#EXTINF:-1,Звезда 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8?version=3#parser
+#EXTINF:-1,Звезда HD
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-logo="https://peers.tv/data/illustrations/ills/2021/04/29/250656/250656146.png",Звезда Плюс
+http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-logo="https://peers.tv/data/illustrations/ills/2021/04/29/250656/250656146.png",Звезда Плюс HD
+http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist_hdhigh.m3u8
+#EXTINF:-1,Мир 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8?version=3#parser
+#EXTINF:-1,Мир HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1,Мир 24 HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1,ТНТ 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=3#parser
+#EXTINF:-1,ТНТ4 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=3#parser
+#EXTINF:-1,Ю 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://otvet.imgsmail.ru/download/u_9ff05f558a17119d9abe4bd13f105ba0_800.jpg",Че! 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8?version=3#parser
+#EXTINF:-1,Спас
+http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://sun9-59.userapi.com/Z2QbT3Cuj707pE8QeQMOo2Ie_4AWZvriJ3MErA/CzhtnnvcsEs.jpg",СТВ HD
+http://80.94.225.126:8080/STV/mono.m3u8
+#EXTINF:-1 tvg-logo="https://www.wifire.ru/uploads/tv_channels/235.png",Суббота! 
+http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8?version=3#parser
+#EXTINF:-1,Москва 24
+http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_MOSKOV24/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="http://telik.live/images/moskva-doverie.png",Москва. Доверие
+http://a787200748-rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/playlist.m3u8?version=3#parser
+#EXTINF:-1,Санкт-Петербург HD
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b4/53/a7/b453a718a6d506df6dc72ef3aeba2b26.jpg",Беларусь 24
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img.vintera.tv/img/ico/sochi24.png",Сочи 24 HD
+http://dmi3y-tv.ru/hls/zabava/region/SOCHI/CH_SOCHI24HD.m3u8
+#EXTINF:-1 tvg-logo="https://ortus-global.com/files/253/pervyy-yaroslavskiy.png",Первый Ярославский
+http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://tmregister.ru/base/1991/DOC/DOCURUTM/DOC276V3/D27666D2/27666700/00000001.jpg",Городской телеканал
+http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8?version=3#parser
+#EXTINF:-1 tvg-logo="https://telebox.cc/upload/photo/ea/PJ/gV/kM/BUGI2J.jpg",Рыбинск-40
+http://a3569458162-rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/playlist.m3u8?version=3#parser
+#EXTINF:-1,2x2
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1,2x2 (доп)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
+#EXTINF:-1,2x2 (доп-2)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
